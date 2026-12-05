@@ -1,0 +1,29 @@
+{
+  "slug": "bling-fiscal-compliance-ncm-cest-auditor",
+  "name": "Bling Fiscal-Compliance NCM-CEST Auditor",
+  "platform": "bling",
+  "niche": "Bling Central de Extensões • Compliance Fiscal e Automação de NF-e",
+  "pitch_summary": "Automatiza a auditoria preventiva de tributação cruzando NCM, CEST e origem da mercadoria contra as regras de ICMS/ST vigentes, bloqueando a emissão de notas com erros de alíquota que geram multas ou retenções na SEFAZ.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "validate_tax_matrix_consistency",
+    "sync_ncm_cest_updates",
+    "block_invalid_nfe_submission"
+  ],
+  "sample_payload": {
+    "product_id": "123456789",
+    "ncm_code": "8517.12.31",
+    "cest_code": "21.054.00",
+    "origin_state": "SP",
+    "destination_state": "RJ",
+    "is_simples_nacional": true,
+    "check_date": "2023-10-27"
+  },
+  "scopes": [
+    "produtos.read",
+    "produtos.write",
+    "notas_fiscais.read",
+    "notas_fiscais.write"
+  ],
+  "payment_url": "https://buy.stripe.com/4gMbJ38g92hQc0sfQD9MZ0x"
+}
